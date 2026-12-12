@@ -35,7 +35,6 @@ function App() {
       </div>
       <div className="scenario-name">{scenario}</div>
       <div className="monsters-list">
-        <div>Monsters:</div>
         <div className="monsters">
           {otherMonsters.map((monster) => (
             <div key={monster.name} className="monster">
