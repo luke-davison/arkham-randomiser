@@ -78,3 +78,8 @@ body {
   justify-content: center;
   gap: 6px;
 }
+
+.monsters-list {
+  display: grid;
+  gap: 24px;
+}
