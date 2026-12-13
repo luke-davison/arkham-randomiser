@@ -43,18 +43,22 @@ function App() {
             </div>
           ))}
         </div>
-        <div>
-          The following monsters appear just in this scenario (and therefore can
-          be stored separately)
-        </div>
-        <div className="monsters">
-          {scenarioSpecificMonsters.map((monster) => (
-            <div key={monster.name} className="monster">
-              <span>{monster.name}</span>
-              <span>x {monster.count}</span>
+        {scenarioSpecificMonsters.length ? (
+          <>
+            <div>
+              The following monsters appear just in this scenario (and therefore
+              can be stored separately)
             </div>
-          ))}
-        </div>
+            <div className="monsters">
+              {scenarioSpecificMonsters.map((monster) => (
+                <div key={monster.name} className="monster">
+                  <span>{monster.name}</span>
+                  <span>x {monster.count}</span>
+                </div>
+              ))}
+            </div>
+          </>
+        ) : undefined}
       </div>
     </div>
   );
